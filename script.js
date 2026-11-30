@@ -6,10 +6,10 @@ let ipk = 3.27;
 
 
 console.log("perkenalakan namaku " + nama);
-console.log("umur aku" + umur);
-console.log("hobi aku" + hobi);
-console.log("jurusan saya" + jurusan);
-console.log("ipk ku" + ipk);
+console.log("umur aku " + umur);
+console.log("hobi aku " + hobi);
+console.log("jurusan saya " + jurusan);
+console.log("ipk ku " + ipk);
 
 nama = "samuel";
 
