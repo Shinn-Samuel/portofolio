@@ -13,4 +13,3 @@ console.log("ipk ku " + ipk);
 
 
 
-
