@@ -11,6 +11,6 @@ console.log("hobi aku " + hobi);
 console.log("jurusan saya " + jurusan);
 console.log("ipk ku " + ipk);
 
-nama = "samuel";
+
 
 
