@@ -8,7 +8,6 @@ if (ipk >= 3.0) {
     console.log(`Selamat, kamu lulus dengan bagus`);
 } else {
     console.log(`Tetap semangat, coba lagi ya!`);
-
 }
 
 console.log(`perkenalkan namaku ${nama}`);
