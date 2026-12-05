@@ -14,7 +14,7 @@ console.log(`perkenalkan namaku ${nama}`);
 console.log("umur aku " + umur);
 console.log("hobi aku " + hobi);
 console.log("jurusan saya " + jurusan);
-console.log(`ipk ku " ${ipk}`);
+console.log(`ipk ku ${ipk}`);
 
 
 
