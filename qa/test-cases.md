@@ -21,3 +21,7 @@ Lingkungan: Firefox (versi: 162.0.1), Windows
 | TC-08 | Halaman lokal dibuka tanpa internet | 1. Matikan internet di laptop. 2. Buka file index.html dari folder. | Halaman tampil lengkap (CSS dan tampilan normal) | File lokal index.html tetap tampil lengkap tanpa internet. Link GitHub Pages tidak bisa dibuka tanpa internet, muncul Unable to connect karena butuh server | PASS |
 | TC-09 | Navigasi hanya dengan keyboard | 1. Buka portofolio. 2. Tekan Tab berulang kali. 3. Tekan Enter pada tombol. | Fokus berpindah ke tombol secara berurutan dan terlihat jelas, Enter membuka link | Fokus Tab berpindah ke tombol Lihat Proyek Saya dengan garis biru tipis yang terlihat, Enter membuka halaman GitHub | PASS |
 | TC-10 | JavaScript dimatikan | 1. Matikan JavaScript di browser. 2. Muat ulang halaman. | Halaman tetap tampil dan terbaca | Halaman tetap tampil lengkap dan terbaca tanpa JavaScript, tidak ada perubahan karena belum ada fitur JavaScript di halaman | PASS |
+
+MARKDOWN
+
+**Ringkasan:** 5 test case negatif dijalankan, 5 lulus, 0 gagal. Dites 21 Desember 2026, Firefox 162.0.1, Windows, dan HP asli.
