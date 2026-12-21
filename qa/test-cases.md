@@ -7,3 +7,16 @@
 | TC-03 | Tampilan di layar HP 375px tidak berantakan | 1. Buka portofolio di ukuran 375px 2. Scroll atas sampai bawah | Semua elemen rapi, tidak ada yang keluar layar | PASS |
 | TC-04 | Teks judul & deskripsi tidak terpotong | 1. Buka portofolio di HP dan laptop 2. Cek semua judul | Semua teks kebaca full, tidak terpotong | PASS |
 | TC-05 | Tidak ada link yang mengarah ke halaman login | 1. Buka portofolio di Incognito 2. Cek semua tombol & link | Semua link bisa dibuka tanpa login | PASS |
+
+## Negative Test Case
+
+Dites pada: 21 Desember 2026
+Lingkungan: Firefox (versi: 162.0.1), Windows
+
+| ID | Judul | Langkah | Hasil yang diharapkan | Hasil sebenarnya | Status |
+|---|---|---|---|---|---|
+| TC-06 | Tampilan di layar sangat kecil (320px) | 1. Buka portofolio. 2. Tekan Ctrl+Shift+M, aktifkan Responsive Design Mode. 3. Atur lebar 320px. 4. Scroll dari atas ke bawah. | Teks tidak terpotong, tombol tidak keluar layar, tidak ada scroll ke samping | Semua teks terbaca dan tidak terpotong, badge HTML dan CSS sebaris dengan JavaScript di bawahnya, tombol Lihat Proyek Saya muat di dalam layar, tidak ada scroll ke samping. Dicek juga di HP asli, halaman tidak bisa digeser kiri-kanan | PASS |
+| TC-07 | Zoom browser 200% | 1. Buka portofolio. 2. Tekan Ctrl dan + sampai zoom 200%. 3. Scroll seluruh halaman. | Konten tetap terbaca, tidak ada elemen yang menumpuk | Konten tetap terbaca di zoom 200%, tidak ada elemen yang menumpuk atau terpotong, tombol tetap terlihat utuh | PASS |
+| TC-08 | Halaman lokal dibuka tanpa internet | 1. Matikan internet di laptop. 2. Buka file index.html dari folder. | Halaman tampil lengkap (CSS dan tampilan normal) | File lokal index.html tetap tampil lengkap tanpa internet. Link GitHub Pages tidak bisa dibuka tanpa internet, muncul Unable to connect karena butuh server | PASS |
+| TC-09 | Navigasi hanya dengan keyboard | 1. Buka portofolio. 2. Tekan Tab berulang kali. 3. Tekan Enter pada tombol. | Fokus berpindah ke tombol secara berurutan dan terlihat jelas, Enter membuka link | Fokus Tab berpindah ke tombol Lihat Proyek Saya dengan garis biru tipis yang terlihat, Enter membuka halaman GitHub | PASS |
+| TC-10 | JavaScript dimatikan | 1. Matikan JavaScript di browser. 2. Muat ulang halaman. | Halaman tetap tampil dan terbaca | Halaman tetap tampil lengkap dan terbaca tanpa JavaScript, tidak ada perubahan karena belum ada fitur JavaScript di halaman | PASS |
