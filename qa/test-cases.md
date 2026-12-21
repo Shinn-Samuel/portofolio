@@ -25,3 +25,6 @@ Lingkungan: Firefox (versi: 162.0.1), Windows
 MARKDOWN
 
 **Ringkasan:** 5 test case negatif dijalankan, 5 lulus, 0 gagal. Dites 21 Desember 2026, Firefox 162.0.1, Windows, dan HP asli.
+
+MARKDOWN
+**Catatan TC-09:** Garis fokus pada tombol terlihat, tetapi tipis. Di layar terang atau bagi pengguna dengan penglihatan kurang, garis setipis ini bisa sulit dilihat. Saran perbaikan: tebalkan garis fokus lewat CSS `:focus`. Status tetap PASS karena hasil yang diharapkan terpenuhi.
