@@ -11,6 +11,7 @@
 ## Negative Test Case
 
 Dites pada: 21 Desember 2026
+
 Lingkungan: Firefox (versi: 162.0.1), Windows
 
 | ID | Judul | Langkah | Hasil yang diharapkan | Hasil sebenarnya | Status |
