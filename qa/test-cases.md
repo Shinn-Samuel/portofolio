@@ -34,3 +34,6 @@ Lingkungan: Firefox (versi: 162.0.1), Windows
 
 **catatan setelah check kode html**
 - Validasi HTML: validator W3C offline sejak insiden keamanan 19-20 Desember 2026 (akses menghasilkan 503) dan validator.nu menghasilkan 502 Bad Gateway. Validasi pengganti via freeformatter.com (HTML standard): No errors found. Perlu validasi ulang di W3C setelah layanan pulih.
+
+**catatan landscape menggunakan hp**
+- Tampilan landscape HP: layout tetap rapi dan di tengah, teks membungkus normal, badge keterampilan sejajar, tidak ada scroll menyamping, tombol terlihat utuh di bagian bawah halaman.
