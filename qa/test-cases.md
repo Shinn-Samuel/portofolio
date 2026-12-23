@@ -28,7 +28,7 @@ Lingkungan: Firefox (versi: 162.0.1), Windows
 
 **Catatan TC-09:** Garis fokus pada tombol terlihat, tetapi tipis. Di layar terang atau bagi pengguna dengan penglihatan kurang, garis setipis ini bisa sulit dilihat. Saran perbaikan: tebalkan garis fokus lewat CSS `:focus`. Status tetap PASS karena hasil yang diharapkan terpenuhi.
 
-**catatan**
+**catatan aksesibilitas**
 - Print preview (Ctrl+P, Firefox): konten muat 1 halaman dan terbaca lengkap, tetapi background badge dan tombol tidak ikut tercetak sehingga tombol tampak seperti teks biasa.
 - Pemeriksaan aksesibilitas Firefox DevTools (All Issues): tidak ditemukan masalah kontras. Satu peringatan keyboard pada `div.notranslate`, yang berasal dari ekstensi penerjemah, bukan kode halaman (terbukti tidak muncul di private window).
 
