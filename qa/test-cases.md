@@ -23,22 +23,24 @@ Lingkungan: Firefox (versi: 162.0.1), Windows
 | TC-10 | JavaScript dimatikan | 1. Matikan JavaScript di browser. 2. Muat ulang halaman. | Halaman tetap tampil dan terbaca | Halaman tetap tampil lengkap dan terbaca tanpa JavaScript, tidak ada perubahan karena belum ada fitur JavaScript di halaman | PASS |
 | TC-11 | Klik link eksternal saat offline | 1. Buka file index.html lokal. 2. Matikan internet. 3. Klik tombol Lihat Proyek Saya. | Browser menampilkan pesan error standar, halaman asal tidak rusak | Klik tombol membuka tab baru ke GitHub, browser menampilkan pesan standar Unable to connect karena offline. Tombol Back di tab baru tidak bisa dipakai karena tab baru belum punya riwayat. Halaman portofolio di tab asal tetap utuh setelah tab error ditutup | PASS |
 
-
-**Ringkasan:** 6 test case negatif dijalankan, 6 lulus, 0 gagal. Dites 21 Desember 2026, Firefox 162.0.1, Windows, dan HP asli.
-
 **Catatan TC-09:** Garis fokus pada tombol terlihat, tetapi tipis. Di layar terang atau bagi pengguna dengan penglihatan kurang, garis setipis ini bisa sulit dilihat. Saran perbaikan: tebalkan garis fokus lewat CSS `:focus`. Status tetap PASS karena hasil yang diharapkan terpenuhi.
 
-**catatan aksesibilitas**
+## Ringkasan Hasil Tes
+Sebanyak 11 test case (TC-01 sampai TC-11) dijalankan pada 21-23 Desember 2026 di Firefox pada Windows, dengan hasil 11 PASS dan 0 FAIL. Selain itu dilakukan 4 pemeriksaan exploratory testing (print preview, aksesibilitas, validasi HTML, dan landscape HP), dengan validasi HTML berstatus Pending retest karena validator W3C sedang offline.
+
+## Exploratory Testing
+
+### Print Preview
 - Print preview (Ctrl+P, Firefox): konten muat 1 halaman dan terbaca lengkap, tetapi background badge dan tombol tidak ikut tercetak sehingga tombol tampak seperti teks biasa.
+### Aksesibilitas
 - Pemeriksaan aksesibilitas Firefox DevTools (All Issues): tidak ditemukan masalah kontras. Satu peringatan keyboard pada `div.notranslate`, yang berasal dari ekstensi penerjemah, bukan kode halaman (terbukti tidak muncul di private window).
 
 ### Validasi HTML
-
 - Status: Pending retest
 - Validator W3C belum dapat digunakan karena layanan sedang offline berdasarkan halaman status W3C.
 - Validator.nu juga mengembalikan error 502 saat pengujian dilakukan.
 - Sebagai pemeriksaan sementara, digunakan freeformatter dan hasilnya: No errors found.
 - Validasi perlu diulang menggunakan W3C setelah layanannya kembali normal.
 
-**catatan landscape menggunakan hp**
+### Landscape HP
 - Tampilan landscape HP: layout tetap rapi dan di tengah, teks membungkus normal, badge keterampilan sejajar, tidak ada scroll menyamping, tombol terlihat utuh di bagian bawah halaman.
