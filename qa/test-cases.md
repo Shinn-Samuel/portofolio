@@ -32,8 +32,13 @@ Lingkungan: Firefox (versi: 162.0.1), Windows
 - Print preview (Ctrl+P, Firefox): konten muat 1 halaman dan terbaca lengkap, tetapi background badge dan tombol tidak ikut tercetak sehingga tombol tampak seperti teks biasa.
 - Pemeriksaan aksesibilitas Firefox DevTools (All Issues): tidak ditemukan masalah kontras. Satu peringatan keyboard pada `div.notranslate`, yang berasal dari ekstensi penerjemah, bukan kode halaman (terbukti tidak muncul di private window).
 
-**catatan setelah check kode html**
-- Validasi HTML: validator W3C offline sejak insiden keamanan 19-20 Desember 2026 (akses menghasilkan 503) dan validator.nu menghasilkan 502 Bad Gateway. Validasi pengganti via freeformatter.com (HTML standard): No errors found. Perlu validasi ulang di W3C setelah layanan pulih.
+### Validasi HTML
+
+- Status: Pending retest
+- Validator W3C belum dapat digunakan karena layanan sedang offline berdasarkan halaman status W3C.
+- Validator.nu juga mengembalikan error 502 saat pengujian dilakukan.
+- Sebagai pemeriksaan sementara, digunakan freeformatter dan hasilnya: No errors found.
+- Validasi perlu diulang menggunakan W3C setelah layanannya kembali normal.
 
 **catatan landscape menggunakan hp**
 - Tampilan landscape HP: layout tetap rapi dan di tengah, teks membungkus normal, badge keterampilan sejajar, tidak ada scroll menyamping, tombol terlihat utuh di bagian bawah halaman.
